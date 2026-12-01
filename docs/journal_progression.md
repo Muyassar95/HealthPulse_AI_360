@@ -265,4 +265,4 @@
 - `outputs/tables/j10_indicateurs_regionaux.csv`
 - `outputs/figures/j10_healthpulse_dashboard.html`
 
-**Statut :** Premier jalon en cours de validation.
+**Statut :** Premier jalon validé.
