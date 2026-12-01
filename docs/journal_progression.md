@@ -227,3 +227,42 @@
 - `outputs/figures/j09_comparateur_indicateurs.html`
 - `outputs/figures/j09_comparaison_regions.html`
 - `outputs/tables/j09_indicateurs_regionaux.csv`
+
+---
+
+## J10 — Consolidation, audit et validation du premier jalon
+
+**Projet :** HealthPulse AI 360  
+**Thématique :** Data Quality, Data Engineering & Territorial Health Intelligence
+
+**Travaux :**
+- Consolidation de la base départementale CNAM–INSEE de 2024.
+- Vérification de la granularité, des clés géographiques et des indicateurs sanitaires.
+- Comparaison des prévalences CNAM avec les proportions théoriques calculées.
+- Préparation d'une fonction Python réutilisable d'audit des données.
+- Agrégation des indicateurs sanitaires et démographiques à l'échelle régionale.
+- Développement d'un premier mini-dashboard interactif avec Plotly.
+- Préparation de la transition vers DuckDB, SQL et Parquet.
+
+**Résultat vérifié :**
+- Résultats antérieurs J7 : Pearson = 0,310 et Spearman = 0,341.
+- Mayotte et la Guyane identifiées comme territoires atypiques concernant la part des 60 ans ou plus.
+- Nombre de départements validés au J10 : 101.
+- Résultats des contrôles qualité : Aucune donnée manquante et incohérente.
+
+**À valider :**
+- Unicité des clés département–année.
+- Couverture géographique et régionale.
+- Cohérence des effectifs et prévalences CNAM.
+- Traitement documenté des valeurs manquantes.
+- Reproductibilité des analyses et des exports.
+- Évaluation d'autonomie J1–J10.
+
+**Preuve :**
+- `notebooks/J10_consolidation_audit.ipynb`
+- `data/processed/healthpulse_diabete_departements_2024_v1.csv`
+- `outputs/tables/j10_audit_qualite.csv`
+- `outputs/tables/j10_indicateurs_regionaux.csv`
+- `outputs/figures/j10_healthpulse_dashboard.html`
+
+**Statut :** Premier jalon en cours de validation.
