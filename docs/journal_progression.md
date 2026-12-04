@@ -7,21 +7,6 @@
 
 ---
 
-## 1. Suivi global
-
-| Jour | Travaux | Statut |
-|---|---|---|
-| J1 | Environnement Python et bases Pandas | Terminé |
-| J2 | Découverte API CNAM et import des données | Terminé |
-| J3 | Extraction diabète 2024 et contrôles qualité | Terminé |
-| J4 | Référentiel géographique et jointure CNAM–COG | Terminé |
-| J5 | Population INSEE, indicateurs d'âge, jointure et Plotly | Terminé |
-| J6 | Analyse statistique exploratoire | Terminé |
-
----
-
-## 2. Progression quotidienne
-
 ### J1 — Prise en main Python et Pandas
 
 **Travaux :** Création d'un DataFrame fictif sur le diabète, calculs statistiques, filtrage, tri et recherche des valeurs manquantes.
