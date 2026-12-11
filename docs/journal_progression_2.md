@@ -71,3 +71,37 @@
 - `outputs/tables/j12_benchmark_csv_parquet.csv`
 - `outputs/figures/j12_compression_stockage.html`
 - `outputs/figures/j12_benchmark_performances.html`
+
+---
+
+### J13 — Data Warehouse et modélisation relationnelle en étoile
+
+**Travaux :**
+- Construction d'un Data Warehouse sanitaire avec DuckDB, SQL et Parquet.
+- Identification de la granularité et des clés métier des données CNAM.
+- Création de cinq tables de dimensions et de deux tables de faits.
+- Contrôle des cardinalités, de l'unicité et de l'intégrité référentielle.
+- Enrichissement des données sanitaires avec les référentiels géographiques et démographiques INSEE.
+- Création de vues analytiques Gold et introduction aux fonctions de fenêtrage SQL.
+- Visualisation interactive des comparaisons sanitaires et de la couverture territoriale.
+
+**Résultat vérifié :**
+- Nombre d'observations dans le Data Warehouse : 579 600.
+- Nombre de dimensions et tables de faits créées : 5 dimensions.
+- Nombre de clés orphelines : 0.
+- Corrélation Pearson reproduite avec SQL : 0,31.
+
+**Tâches validées :**
+- Unicité des clés métier et cohérence des dimensions.
+- Absence de multiplication des observations lors des jointures.
+- Couverture géographique et démographique.
+- Extension du modèle aux données CNAM pluriannuelles.
+- Compatibilité future avec Power BI.
+
+**Preuve :**
+- `notebooks/J13_datawarehouse_modele_etoile.ipynb`
+- `outputs/tables/j13_audit_dimensions.csv`
+- `outputs/tables/j13_integrite_referentielle.csv`
+- `outputs/tables/j13_kpi_datawarehouse.csv`
+- `outputs/figures/j13_comparaison_diabete_93_95.html`
+
