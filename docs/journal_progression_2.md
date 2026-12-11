@@ -41,6 +41,8 @@
 
 ## J12 — Parquet et optimisation du stockage Big Data
 
+**Date :** 07 décembre 2026
+
 **Travaux :**
 - Conversion des données CNAM 2024 en fichiers Parquet avec compression ZSTD.
 - Organisation des données selon une architecture Bronze / Silver / Gold.
@@ -75,6 +77,8 @@
 ---
 
 ### J13 — Data Warehouse et modélisation relationnelle en étoile
+
+**Date** : 11 décembre 2026
 
 **Travaux :**
 - Construction d'un Data Warehouse sanitaire avec DuckDB, SQL et Parquet.
